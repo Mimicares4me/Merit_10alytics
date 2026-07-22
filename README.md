@@ -13,14 +13,14 @@ I specialise in transforming healthcare data into actionable insights using:
 
 ---
 
+
 ## 🔬 Featured Projects
 
 ### Patient Alert Dashboard
 Healthcare Remote Patient Monitoring Analytics
 
 Tools:
-- Power BI
-- SQL
+- Tablue
 - Data Modelling
 
 Key insights:
@@ -29,7 +29,26 @@ Key insights:
 - Evaluated clinician response performance
 
 ---
+### 📊 Featured Projects
 
+#### Patient Alert Dashboard
+Healthcare Remote Patient Monitoring Analytics — **Most Recent**
+
+---
+
+### 📂 Previous Projects
+
+#### Green Valley Medical Centre Operational Analysis
+End‑to‑end data cleaning, performance tracking, and trend reporting for clinic operations
+- **Tools used**: Excel
+
+#### Global HIV Trends & Treatment Effectiveness Analysis
+Analysed worldwide prevalence patterns, treatment uptake, and outcome metrics across regions
+- **Tools used**: Power BI
+
+#### Skin Cancer Risk Intelligence & Patient Diagnosis Optimization
+Built structured queries to identify risk factors, streamline diagnostic workflows, and improve clinical decision‑making
+- **Tools used**: SQL
 ### Genomic Data Analysis
 
 Tools:
